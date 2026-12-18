@@ -45,7 +45,7 @@ Essas experiências me ajudam a conectar a engenharia de software aos desafios r
 | Projeto | Problema que motiva a solução | Status |
 | :--- | :--- | :--- |
 | **Performance Intelligence** | Facilitar o acompanhamento e a análise de indicadores financeiros e de performance por meio de um dashboard interativo. | Em desenvolvimento |
-| **DataFlow Automation** | Simplificar a consolidação de planilhas, reduzir tarefas manuais e tornar rotinas de dados mais acessíveis a novos usuários. | Protótipo inicial |
+| [**BetterMacro (MacroPilot)**](https://github.com/Pedroso7900/Better-Macro) | Simplificar a consolidação de planilhas, reduzir tarefas manuais e tornar rotinas de dados mais acessíveis a novos usuários. | Protótipo inicial |
 | **WakePoint** | Ajudar passageiros a descansar durante viagens e receber um alerta ao se aproximarem do destino. | Em planejamento |
 | [**MaestroHub**](https://github.com/Pedroso7900/maestrohubProject) | Automatizar tarefas recorrentes de maestros, incluindo a organização e separação de partituras em PDF. | Protótipo |
 
