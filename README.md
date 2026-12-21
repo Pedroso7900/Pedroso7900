@@ -10,6 +10,9 @@ Curitiba, Paraná — Brasil 🇧🇷
 
 `Python` · `React` · `TypeScript` · `SQL` · `AI-Assisted Development`
 
+**Portfólio**
+https://gabriel-pedroso-portfolio.vercel.app/
+
 </div>
 
 ---
@@ -22,21 +25,53 @@ Meu interesse por tecnologia vai além da programação: gosto de entender como 
 
 Acredito que um bom sistema não deve apenas executar uma tarefa. Ele deve facilitar a vida de quem o utiliza, reduzir a dependência de conhecimento individual e permitir que as pessoas dediquem seu tempo a atividades de maior valor.
 
-## Experiência profissional
 
-### Renault | Estudos Econômicos
+## 💼 Experiência Profissional
 
-- Desenvolvimento de automações para rotinas financeiras e análises de performance.
-- Apoio à construção de dashboards, indicadores e reportings.
-- Levantamento de requisitos e desenvolvimento de soluções para necessidades de negócio.
-- Exploração de inteligência artificial aplicada à consolidação e análise de informações.
+Minha trajetória profissional conecta Engenharia de Software, automação de processos, análise de dados e inteligência artificial, com foco no desenvolvimento de soluções para desafios reais de negócio.
 
-### Profarma | Operações
+### 🚗 Renault | Estudos Econômicos
+`2026 - Atualmente`
 
-- Vivência em processos operacionais, organização de rotinas e melhoria contínua.
-- Contato prático com a metodologia Lean e identificação de oportunidades de eficiência.
+- Desenvolvimento de aplicações e automações para processos financeiros.
+- Criação de dashboards interativos para análise de rentabilidade e performance.
+- Desenvolvimento de soluções para consolidação de dados e geração de relatórios gerenciais.
+- Desenvolvimento de agentes e assistentes de inteligência artificial.
+- Levantamento de requisitos e desenvolvimento de soluções orientadas às necessidades do negócio.
 
-Essas experiências me ajudam a conectar a engenharia de software aos desafios reais das empresas, considerando não apenas a tecnologia, mas também a usabilidade, os processos e as necessidades dos usuários.
+**Tecnologias:** `Python` `React` `TypeScript` `FastAPI` `VBA` `Power BI` `Spotfire` `AI`
+
+---
+
+### 🚛 Volvo | Tesouraria
+`2024 - 2025`
+
+- Participação no desenvolvimento de um sistema de geração automatizada de contratos de financiamento.
+- Desenvolvimento de automações para processos financeiros e operacionais.
+- Levantamento de requisitos e implementação de regras de negócio.
+- Colaboração com diferentes departamentos para identificar oportunidades de digitalização e automação.
+
+**Tecnologias:** `Python` `VBA` `Excel` `Process Automation`
+
+---
+
+### 🚗 Renault | Supply Chain
+`2023 - 2024`
+
+- Desenvolvimento de dashboards e ferramentas de visualização de dados.
+- Criação de automações utilizando Python e VBA.
+- Desenvolvimento de robôs RPA para execução de tarefas repetitivas e interação com sistemas.
+- Mapeamento de processos e identificação de oportunidades de melhoria operacional.
+
+**Tecnologias:** `Python` `PyAutoGUI` `VBA` `Excel` `RPA`
+
+---
+
+## 🎯 Minha Visão como Desenvolvedor
+
+Acredito que a engenharia de software começa pela compreensão de um problema.
+
+Minha experiência em ambientes corporativos me permite combinar conhecimento técnico, visão de negócio e pensamento analítico para desenvolver soluções intuitivas, escaláveis e eficientes, capazes de gerar valor real para empresas e usuários.
 
 ---
 
